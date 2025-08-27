@@ -1,8 +1,8 @@
 'use strict';
 
-const makeOrdinal: string = require('./makeOrdinal');
-const isFinite: boolean = require('./isFinite');
-const isSafeNumber:boolean = require('./isSafeNumber');
+const makeOrdinal = require('./makeOrdinal');
+const isFinite = require('./isFinite');
+const isSafeNumber = require('./isSafeNumber');
 
 const TEN: number = 10;
 const ONE_HUNDRED: number = 100;
@@ -11,7 +11,7 @@ const ONE_MILLION: number = 1000000;
 const ONE_BILLION: number = 1000000000;           //         1.000.000.000 (9)
 const ONE_TRILLION: number = 1000000000000;       //     1.000.000.000.000 (12)
 const ONE_QUADRILLION: number = 1000000000000000; // 1.000.000.000.000.000 (15)
-const MAX: bigint = 9007199254740992n;             // 9.007.199.254.740.992 (15)
+const MAX: number = 9007199254740992;             // 9.007.199.254.740.992 (15)
 
 const LESS_THAN_TWENTY: string[] = [
     'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten',
@@ -30,7 +30,7 @@ const TENTHS_LESS_THAN_HUNDRED: string[] = [
  * @param {boolean} [asOrdinal] - Deprecated, use toWordsOrdinal() instead!
  * @returns {string}
  */
-function toWords(number: string, asOrdinal: boolean):string {
+function toWords(number: string, asOrdinal?: boolean):number | string {
     let words: string;
     let num: number = parseInt(number, 10);
 
