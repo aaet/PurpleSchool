@@ -1,8 +1,8 @@
 'use strict';
 
-const makeOrdinal: string = require('./makeOrdinal');
-const isFinite: boolean = require('./isFinite');
-const isSafeNumber:boolean = require('./isSafeNumber');
+const makeOrdinal = require('./makeOrdinal');
+const isFinite = require('./isFinite');
+const isSafeNumber = require('./isSafeNumber');
 
 const TEN: number = 10;
 const ONE_HUNDRED: number = 100;
